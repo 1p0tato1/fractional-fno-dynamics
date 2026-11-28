@@ -3,5 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 results/
-# local clone of the paper authors' repo, not our code
-delNO/
+# datasets and logs written by the notebooks
+data/
+logs/

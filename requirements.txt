@@ -1,5 +1,9 @@
 torch
 numpy
-matplotlib
+scipy
 pandas
+matplotlib
+h5py
+gdown
+tqdm
 jupyter
