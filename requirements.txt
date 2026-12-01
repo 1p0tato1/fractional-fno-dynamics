@@ -1,9 +1,12 @@
+# our code: onestep.py, Q1_fractional_fno.ipynb
 torch
 numpy
-scipy
 pandas
 matplotlib
+jupyter
+
+# only for the authors' reference notebooks in delNO/
+scipy
 h5py
 gdown
 tqdm
-jupyter
