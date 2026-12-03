@@ -1,3 +1,0 @@
-,one-step MSE,one-step rel. L2 (%),rollout MSE,rollout mean rel. L2 (%),rollout last step rel. L2 (%)
-FNO (pairs),5.189808689465281e-07,0.054386612,4.6838094931445085e-06,0.49049315,0.70965874
-persistence baseline,0.006205677520483732,3.959388,0.7030488848686218,439.3033,533.19727

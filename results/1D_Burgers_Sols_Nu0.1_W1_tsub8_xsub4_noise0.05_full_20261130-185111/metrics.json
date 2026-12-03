@@ -1,8 +1,0 @@
-{
-  "one_step_mse": 1.1680111811074312e-06,
-  "one_step_rel_pct": 0.12743428349494934,
-  "rollout_mean_rel_pct": 0.730578601360321,
-  "rollout_last_rel_pct": 1.0620828866958618,
-  "baseline_one_step_rel_pct": 8.412984848022461,
-  "baseline_rollout_mean_rel_pct": 444.2625427246094
-}
