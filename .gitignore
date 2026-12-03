@@ -5,3 +5,4 @@ __pycache__/
 # datasets and logs written by the notebooks
 data/
 logs/
+results/
